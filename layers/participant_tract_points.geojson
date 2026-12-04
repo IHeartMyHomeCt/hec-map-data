@@ -1604,6 +1604,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -72.7927022,
+          41.9071361
+        ]
+      },
+      "properties": {
+        "geoid": "09003466201",
+        "name": "Census Tract 4662.01",
+        "town": "",
+        "total": 1,
+        "undefined": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.8518136,
           41.8907225
         ]
@@ -3073,6 +3090,23 @@
       "properties": {
         "geoid": "09005425400",
         "name": "Census Tract 4254",
+        "town": "",
+        "total": 1,
+        "undefined": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9988568,
+          41.6739589
+        ]
+      },
+      "properties": {
+        "geoid": "09005425500",
+        "name": "Census Tract 4255",
         "town": "",
         "total": 1,
         "undefined": 1
