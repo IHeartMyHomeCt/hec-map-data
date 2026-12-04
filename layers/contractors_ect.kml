@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>Contractors: Energize CT approved</name>
-    <description>Generated 2026-12-03 04:54 EST from Airtable Contractors / Energize CT map. Do not edit by hand.</description>
+    <description>Generated 2026-12-04 04:54 EST from Airtable Contractors / Energize CT map. Do not edit by hand.</description>
     <Style id="pt">
       <IconStyle>
         <color>ff2fa34c</color>
@@ -2920,7 +2920,7 @@
       <name>Kleeberg Mechanical Services LLC</name>
       <description><![CDATA[Display Name: Kleeberg Mechanical Services LLC<br>Phone: (413) 547-8142<br>Services: Heat pump air conditioning installation, Heat pump water heating installation, Heating system installation<br>Energize CT?: Yes]]></description>
       <styleUrl>#pt</styleUrl>
-      <Point><coordinates>-72.505572763248,42.189280806291,0</coordinates></Point>
+      <Point><coordinates>-72.505573750016,42.189281924997,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>KMK Mechanical</name>
@@ -5141,6 +5141,18 @@
       <description><![CDATA[Display Name: ZRL Mechanical LLC<br>Phone: (203) 815-2308<br>Services: Heat pump air conditioning installation, Heating system installation<br>Energize CT?: Yes]]></description>
       <styleUrl>#pt</styleUrl>
       <Point><coordinates>-73.111029086671,41.362638923899,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Champion Electric</name>
+      <description><![CDATA[Display Name: Champion Electric<br>Town: Stratford<br>Phone: (203) 378-0169<br>Services: Knob and tube wiring remediation, Electrical]]></description>
+      <styleUrl>#pt</styleUrl>
+      <Point><coordinates>-73.1860811,41.1876046,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>iTec Electric</name>
+      <description><![CDATA[Display Name: iTec Electric<br>Town: Danbury<br>Phone: (203) 648-2445<br>Services: Electrical<br>Energize CT?: Yes]]></description>
+      <styleUrl>#pt</styleUrl>
+      <Point><coordinates>-73.43664489999999,41.3861135,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
