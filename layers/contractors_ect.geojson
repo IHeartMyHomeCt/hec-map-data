@@ -43909,7 +43909,7 @@
       },
       "properties": {
         "name": "iTec Electric",
-        "description": "Display Name: iTec Electric<br>Town: Danbury<br>Phone: (203) 648-2445<br>Services: Electrical<br>Energize CT?: Yes",
+        "description": "Display Name: iTec Electric<br>Town: Danbury<br>Phone: (203) 648-2445<br>Services: Electrical, Heat pump air conditioning installation<br>Energize CT?: Yes",
         "business_name": "iTec Electric",
         "address": "25A Fairfield Ave Danbury CT 06810",
         "town": "Danbury",
@@ -43919,7 +43919,7 @@
         "service_attic": "No",
         "service_bsmt": "No",
         "service_controls": "No",
-        "service_cool": "No",
+        "service_cool": "Yes",
         "service_cool_ie": "No",
         "service_dhw": "No",
         "service_dhw_ie": "No",
@@ -43945,7 +43945,7 @@
         "service_wall_ie": "No",
         "service_windows": "No",
         "service_windows_ie": "No",
-        "services": "Electrical",
+        "services": "Electrical, Heat pump air conditioning installation",
         "energize_ct": "Yes"
       }
     }
