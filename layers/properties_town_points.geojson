@@ -621,8 +621,8 @@
       "properties": {
         "name": "Griswold",
         "town": "Griswold",
-        "total": 2,
-        "properties": 2
+        "total": 3,
+        "properties": 3
       }
     },
     {
@@ -1005,8 +1005,8 @@
       "properties": {
         "name": "New Haven",
         "town": "New Haven",
-        "total": 782,
-        "properties": 782
+        "total": 783,
+        "properties": 783
       }
     },
     {
